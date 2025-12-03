@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | WhyCare</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1 class="logo">WhyCare</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="cart.html">Cart🛒</a>
+        </nav>
+    </header>
+
+    <section class="featured">
+        <h2>Our Products</h2>
+        <div class="product-grid">
+            <div class="product">
+                <img src="images/serum.jpg" alt="Face Serum">
+                <h3>Vitamin C Serum</h3>
+                <p>₹999</p>
+                <button class="btn" onclick="addToCart('Vitamin C Serum', 999, 'images/serum.jpg')">Add to Cart</button>
+            </div>
+
+            <div class="product">
+                <img src="images/foundation.jpg" alt="Foundation">
+                <h3>Glow Foundation</h3>
+                <p>₹799</p>
+                <button class="btn" onclick="addToCart('Glow Foundation', 799, 'images/foundation.jpg')">Add to Cart</button>
+            </div>
+
+            <div class="product">
+                <img src="images/mask.jpg" alt="Face Mask">
+                <h3>Charcoal Face Mask</h3>
+                <p>₹499</p>
+                <button class="btn" onclick="addToCart('Charcoal Face Mask', 499, 'images/mask.jpg')">Add to Cart</button>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 WhyCare. All Rights Reserved.</p>
+        <p>Real ingredients. Real results.</p>
+    </footer>
+    <script src="script.js"></script>
+
+</body>
+
+</html>

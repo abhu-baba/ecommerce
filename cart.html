@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart | WhyCare</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1 class="logo">WhyCare</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="cart.html">Cart🛒</a>
+        </nav>
+    </header>
+
+    <section class="featured">
+        <h2>Your Cart</h2>
+        <div id="cart-items" class="cart-container"></div>
+        <h3 id="cart-total"></h3>
+        <button class="btn" onclick="checkout()">Proceed to Payment</button>
+    </section>
+
+    <footer>
+        <p>© 2025 WhyCare. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        displayCart();
+    </script>
+</body>
+
+</html>
